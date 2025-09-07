@@ -1,0 +1,660 @@
+2025-09-07 15:54:10,373 | WARNING | sghss | NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-09-07 16:00:05,491 | WARNING | sghss | NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-09-07 16:00:05,586 | WARNING | sghss | NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-09-07 16:05:57,924 | WARNING | sghss | NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-09-07 16:06:55,533 | WARNING | sghss | NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-09-07 16:06:58,578 | WARNING | sghss | NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-09-07 16:07:47,937 | WARNING | sghss | NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-09-07 16:07:55,907 | WARNING | sghss | NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-09-07 16:07:56,733 | WARNING | sghss | NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-09-07 16:07:57,569 | WARNING | sghss | NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-09-07 16:08:19,234 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 206, in create_paciente
+    obj = paciente_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:08:21,347 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 206, in create_paciente
+    obj = paciente_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:08:54,585 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 206, in create_paciente
+    obj = paciente_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:08:56,503 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 206, in create_paciente
+    obj = paciente_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:08:58,905 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 206, in create_paciente
+    obj = paciente_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:11:56,284 | INFO | sghss | Paciente criado id=1
+2025-09-07 16:11:56,286 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 209, in create_paciente
+    return paciente_schema.jsonify(obj), 201
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PacienteSchema' object has no attribute 'jsonify'
+2025-09-07 16:12:14,514 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\pg8000\legacy.py", line 254, in execute
+    self._context = self._c.execute_unnamed(
+                    ~~~~~~~~~~~~~~~~~~~~~~~^
+        statement, vals=vals, oids=self._input_oids, stream=stream
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\pg8000\core.py", line 707, in execute_unnamed
+    self.handle_messages(context)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\pg8000\core.py", line 827, in handle_messages
+    raise context.error
+pg8000.exceptions.DatabaseError: {'S': 'ERRO', 'V': 'ERROR', 'C': '23505', 'M': 'duplicar valor da chave viola a restrição de unicidade "pacientes_email_key"', 'D': 'Chave (email)=(ana@example.com) já existe.', 's': 'public', 't': 'pacientes', 'n': 'pacientes_email_key', 'F': 'nbtinsert.c', 'L': '673', 'R': '_bt_check_unique'}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\pg8000\legacy.py", line 281, in execute
+    raise cls(msg)
+pg8000.dbapi.IntegrityError: {'S': 'ERRO', 'V': 'ERROR', 'C': '23505', 'M': 'duplicar valor da chave viola a restrição de unicidade "pacientes_email_key"', 'D': 'Chave (email)=(ana@example.com) já existe.', 's': 'public', 't': 'pacientes', 'n': 'pacientes_email_key', 'F': 'nbtinsert.c', 'L': '673', 'R': '_bt_check_unique'}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 207, in create_paciente
+    db.session.add(obj); db.session.commit()
+                         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\scoping.py", line 599, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 4345, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 4480, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 4441, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\pg8000\legacy.py", line 281, in execute
+    raise cls(msg)
+sqlalchemy.exc.IntegrityError: (pg8000.dbapi.IntegrityError) {'S': 'ERRO', 'V': 'ERROR', 'C': '23505', 'M': 'duplicar valor da chave viola a restrição de unicidade "pacientes_email_key"', 'D': 'Chave (email)=(ana@example.com) já existe.', 's': 'public', 't': 'pacientes', 'n': 'pacientes_email_key', 'F': 'nbtinsert.c', 'L': '673', 'R': '_bt_check_unique'}
+[SQL: INSERT INTO pacientes (nome, data_nascimento, telefone, email, created_at) VALUES (%s::VARCHAR, %s::DATE, %s::VARCHAR, %s::VARCHAR, %s::TIMESTAMP WITHOUT TIME ZONE) RETURNING pacientes.id]
+[parameters: ('Ana Souza', datetime.date(1990, 5, 12), '(35) 99999-8888', 'ana@example.com', datetime.datetime(2025, 9, 7, 19, 12, 14, 289549))]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-09-07 16:13:54,457 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\pg8000\legacy.py", line 254, in execute
+    self._context = self._c.execute_unnamed(
+                    ~~~~~~~~~~~~~~~~~~~~~~~^
+        statement, vals=vals, oids=self._input_oids, stream=stream
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\pg8000\core.py", line 707, in execute_unnamed
+    self.handle_messages(context)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\pg8000\core.py", line 827, in handle_messages
+    raise context.error
+pg8000.exceptions.DatabaseError: {'S': 'ERRO', 'V': 'ERROR', 'C': '23505', 'M': 'duplicar valor da chave viola a restrição de unicidade "pacientes_email_key"', 'D': 'Chave (email)=(ana@example.com) já existe.', 's': 'public', 't': 'pacientes', 'n': 'pacientes_email_key', 'F': 'nbtinsert.c', 'L': '673', 'R': '_bt_check_unique'}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\pg8000\legacy.py", line 281, in execute
+    raise cls(msg)
+pg8000.dbapi.IntegrityError: {'S': 'ERRO', 'V': 'ERROR', 'C': '23505', 'M': 'duplicar valor da chave viola a restrição de unicidade "pacientes_email_key"', 'D': 'Chave (email)=(ana@example.com) já existe.', 's': 'public', 't': 'pacientes', 'n': 'pacientes_email_key', 'F': 'nbtinsert.c', 'L': '673', 'R': '_bt_check_unique'}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 207, in create_paciente
+    db.session.add(obj); db.session.commit()
+                         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\scoping.py", line 599, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 4345, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 4480, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\session.py", line 4441, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\pg8000\legacy.py", line 281, in execute
+    raise cls(msg)
+sqlalchemy.exc.IntegrityError: (pg8000.dbapi.IntegrityError) {'S': 'ERRO', 'V': 'ERROR', 'C': '23505', 'M': 'duplicar valor da chave viola a restrição de unicidade "pacientes_email_key"', 'D': 'Chave (email)=(ana@example.com) já existe.', 's': 'public', 't': 'pacientes', 'n': 'pacientes_email_key', 'F': 'nbtinsert.c', 'L': '673', 'R': '_bt_check_unique'}
+[SQL: INSERT INTO pacientes (nome, data_nascimento, telefone, email, created_at) VALUES (%s::VARCHAR, %s::DATE, %s::VARCHAR, %s::VARCHAR, %s::TIMESTAMP WITHOUT TIME ZONE) RETURNING pacientes.id]
+[parameters: ('Ana Souza', datetime.date(1990, 5, 12), '(35) 99999-8888', 'ana@example.com', datetime.datetime(2025, 9, 7, 19, 13, 54, 453984))]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-09-07 16:14:00,652 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 244, in create_medico
+    obj = medico_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:14:09,119 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 244, in create_medico
+    obj = medico_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:14:24,576 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 244, in create_medico
+    obj = medico_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:14:48,818 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 244, in create_medico
+    obj = medico_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:15:25,703 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 244, in create_medico
+    obj = medico_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:16:30,790 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 244, in create_medico
+    obj = medico_schema.load(data)
+  File "C:\Users\Camila Pivoto\AppData\Local\Programs\Python\Python313\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 93, in load
+    raise ValueError("Deserialization requires a session")
+ValueError: Deserialization requires a session
+2025-09-07 16:21:22,655 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\pg8000\legacy.py", line 254, in execute
+    self._context = self._c.execute_unnamed(
+                    ~~~~~~~~~~~~~~~~~~~~~~~^
+        statement, vals=vals, oids=self._input_oids, stream=stream
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\pg8000\core.py", line 707, in execute_unnamed
+    self.handle_messages(context)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\pg8000\core.py", line 827, in handle_messages
+    raise context.error
+pg8000.exceptions.DatabaseError: {'S': 'ERRO', 'V': 'ERROR', 'C': '23505', 'M': 'duplicar valor da chave viola a restrição de unicidade "pacientes_email_key"', 'D': 'Chave (email)=(ana@example.com) já existe.', 's': 'public', 't': 'pacientes', 'n': 'pacientes_email_key', 'F': 'nbtinsert.c', 'L': '673', 'R': '_bt_check_unique'}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\pg8000\legacy.py", line 281, in execute
+    raise cls(msg)
+pg8000.dbapi.IntegrityError: {'S': 'ERRO', 'V': 'ERROR', 'C': '23505', 'M': 'duplicar valor da chave viola a restrição de unicidade "pacientes_email_key"', 'D': 'Chave (email)=(ana@example.com) já existe.', 's': 'public', 't': 'pacientes', 'n': 'pacientes_email_key', 'F': 'nbtinsert.c', 'L': '673', 'R': '_bt_check_unique'}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 207, in create_paciente
+    db.session.add(obj); db.session.commit()
+                         ~~~~~~~~~~~~~~~~~^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\scoping.py", line 599, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4345, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4480, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4441, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\pg8000\legacy.py", line 281, in execute
+    raise cls(msg)
+sqlalchemy.exc.IntegrityError: (pg8000.dbapi.IntegrityError) {'S': 'ERRO', 'V': 'ERROR', 'C': '23505', 'M': 'duplicar valor da chave viola a restrição de unicidade "pacientes_email_key"', 'D': 'Chave (email)=(ana@example.com) já existe.', 's': 'public', 't': 'pacientes', 'n': 'pacientes_email_key', 'F': 'nbtinsert.c', 'L': '673', 'R': '_bt_check_unique'}
+[SQL: INSERT INTO pacientes (nome, data_nascimento, telefone, email, created_at) VALUES (%s::VARCHAR, %s::DATE, %s::VARCHAR, %s::VARCHAR, %s::TIMESTAMP WITHOUT TIME ZONE) RETURNING pacientes.id]
+[parameters: ('Ana Souza', datetime.date(1990, 5, 12), '(35) 99999-8888', 'ana@example.com', datetime.datetime(2025, 9, 7, 19, 21, 22, 543635))]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-09-07 16:21:25,256 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 244, in create_medico
+    obj = medico_schema.load(data, session=db.session)
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 96, in load
+    return super().load(data, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\marshmallow\schema.py", line 722, in load
+    return self._do_load(
+           ~~~~~~~~~~~~~^
+        data, many=many, partial=partial, unknown=unknown, postprocess=True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\marshmallow\schema.py", line 909, in _do_load
+    raise exc
+marshmallow.exceptions.ValidationError: {'crm': ['Missing data for required field.'], 'telefone': ['Unknown field.']}
+2025-09-07 16:21:47,720 | ERROR | sghss | Erro inesperado
+Traceback (most recent call last):
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "d:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\app.py", line 244, in create_medico
+    obj = medico_schema.load(data, session=db.session)
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\marshmallow_sqlalchemy\load_instance_mixin.py", line 96, in load
+    return super().load(data, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\marshmallow\schema.py", line 722, in load
+    return self._do_load(
+           ~~~~~~~~~~~~~^
+        data, many=many, partial=partial, unknown=unknown, postprocess=True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Uninter\2025\Projeto - Desenvolvimento Back End\Projeto Backend\.venv\Lib\site-packages\marshmallow\schema.py", line 909, in _do_load
+    raise exc
+marshmallow.exceptions.ValidationError: {'crm': ['Missing data for required field.'], 'telefone': ['Unknown field.']}

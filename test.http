@@ -1,0 +1,83 @@
+### Criar paciente
+POST http://localhost:5000/pacientes
+Content-Type: application/json
+
+{
+  "nome": "Ana Souza",
+  "data_nascimento": "1990-05-12",
+  "telefone": "(35) 99999-8888",
+  "email": "ana@example.com"
+}
+
+###
+
+### Criar médico
+POST http://localhost:5000/medicos
+Content-Type: application/json
+
+{
+  "nome": "Dr. João Silva",
+  "especialidade": "Cardiologia",
+  "telefone": "(35) 98888-7777",
+  "email": "joao.silva@hospital.com"
+}
+
+###
+
+### Listar pacientes
+GET http://localhost:5000/pacientes
+
+###
+
+### Listar médicos
+GET http://localhost:5000/medicos
+
+###
+
+### Criar consulta
+POST http://localhost:5000/consultas
+Content-Type: application/json
+
+{
+  "paciente_id": 1,
+  "medico_id": 1,
+  "data": "2025-09-10T14:00:00"
+}
+
+###
+
+### Listar consultas
+GET http://localhost:5000/consultas
+
+###
+
+### Buscar paciente por ID
+GET http://localhost:5000/pacientes/1
+
+###
+
+### Atualizar paciente
+PUT http://localhost:5000/pacientes/1
+Content-Type: application/json
+
+{
+  "nome": "Ana Carolina Souza",
+  "data_nascimento": "1990-05-12",
+  "telefone": "(35) 99999-8888",
+  "email": "ana.carolina@example.com"
+}
+
+###
+
+### Deletar consulta
+DELETE http://localhost:5000/consultas/1
+
+###
+
+### Deletar médico
+DELETE http://localhost:5000/medicos/1
+
+###
+
+### Deletar paciente
+DELETE http://localhost:5000/pacientes/1
